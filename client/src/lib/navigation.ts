@@ -37,7 +37,7 @@ export const navigationConfig: NavItem[] = [
     title: 'Projects',
     href: '/projects',
     icon: FolderKanban,
-    roles: ['entrepreneur', 'cluster_spv'],
+    roles: ['entrepreneur'],
   },
   {
     title: 'Templates',
@@ -55,12 +55,12 @@ export const navigationConfig: NavItem[] = [
     icon: HelpCircle,
   },
   
-  // Reviewer navigation
+  // Reviewer navigation (admin only)
   {
     title: 'Reviewer',
     href: '/reviewer',
     icon: ClipboardCheck,
-    roles: ['reviewer', 'admin'],
+    roles: ['admin'],
     children: [
       {
         title: 'Assignments',

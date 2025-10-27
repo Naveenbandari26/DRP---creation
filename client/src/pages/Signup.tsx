@@ -94,14 +94,13 @@ export default function Signup() {
                   <SelectValue placeholder="Select your role" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="entrepreneur">Individual Entrepreneur</SelectItem>
-                  <SelectItem value="cluster_spv">Cluster SPV Lead</SelectItem>
-                  <SelectItem value="reviewer">Bank / Reviewer</SelectItem>
+                  <SelectItem value="entrepreneur">Entrepreneur</SelectItem>
+                  <SelectItem value="admin">Administrator</SelectItem>
                 </SelectContent>
               </Select>
             </div>
 
-            {(formData.role === 'entrepreneur' || formData.role === 'cluster_spv') && (
+            {formData.role === 'entrepreneur' && (
               <div className="space-y-2">
                 <Label htmlFor="udyam">Udyam Registration Number (Optional)</Label>
                 <Input

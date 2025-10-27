@@ -1,4 +1,4 @@
-export type UserRole = 'entrepreneur' | 'cluster_spv' | 'reviewer' | 'admin';
+export type UserRole = 'entrepreneur' | 'admin';
 
 export interface User {
   id: string;
@@ -32,18 +32,6 @@ const permissions: Record<UserRole, Action[]> = {
     'read:project',
     'update:project',
     'delete:project',
-  ],
-  cluster_spv: [
-    'create:project',
-    'read:project',
-    'update:project',
-    'delete:project',
-    'manage:members',
-  ],
-  reviewer: [
-    'read:project',
-    'review:project',
-    'approve:project',
   ],
   admin: [
     'create:project',
